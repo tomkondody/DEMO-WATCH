@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - The Heritage Timekeeper</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">The Heritage Timekeeper</a>
+            <nav class="main-nav" id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a>
+            </nav>
+            <div class="header-actions">
+                <div class="header-clock" id="clock"></div>
+                <div class="header-cart">
+                    <a href="cart.html">🛒</a>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Your Shopping Cart</h1>
+        </section>
+
+        <div class="container content-section">
+            <div class="cart-layout" id="cart-layout">
+                <div class="cart-items" id="cart-items">
+                    <!-- Cart items will be dynamically inserted here -->
+                </div>
+                <div class="cart-summary" id="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-line">
+                        <span>Subtotal</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Shipping</span>
+                        <span>FREE</span>
+                    </div>
+                    <div class="summary-line total">
+                        <span>Total</span>
+                        <span id="total">₹0</span>
+                    </div>
+                    <button id="whatsapp-checkout-btn" class="btn btn-primary">Checkout on WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>About Us</h4><p>Founded in 1928, The Heritage Timekeeper is dedicated to preserving the art of watchmaking.</p></div>
+                <div class="footer-section"><h4>Shop</h4><a href="products.html">All Products</a><a href="#">Accessories</a></div>
+                <div class="footer-section"><h4>Support</h4><a href="#">Contact Us</a><a href="#">Shipping & Returns</a></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 The Heritage Timekeeper. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

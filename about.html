@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - The Heritage Timekeeper</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">The Heritage Timekeeper</a>
+            <nav class="main-nav" id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a> <!-- Changed from Contact -->
+            </nav>
+            <!-- This container for clock and cart helps with layout -->
+            <div style="display: flex; align-items: center;">
+                <div class="header-clock" id="clock"></div>
+                <div class="header-cart">
+                    <a href="cart.html" aria-label="View Shopping Cart">
+                        <!-- You can use an emoji or an SVG icon here -->
+                        🛒
+                    </a>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="page-header">
+            <h1>Our Story</h1>
+        </section>
+
+        <div class="container content-section" style="max-width: 800px; text-align: left; line-height: 1.8;">
+            <p><strong>Founded in 1928, The Heritage Timekeeper began not as a business, but as a passion project by a single watchmaker, Alistair Finch.</strong> In his small workshop, surrounded by the scent of brass and oil, Alistair dedicated his life to the art of horology—the study of time.</p>
+            
+            
+
+            <p>He believed that a watch was more than a mere instrument for telling time; it was a companion, a piece of history, and a mechanical marvel that connected its owner to a tradition of craftsmanship stretching back centuries. His philosophy was simple: build watches that last for generations, not just for a season.</p>
+
+            <p>Today, nearly a century later, we uphold Alistair's vision. We are a family-run establishment that scours the globe for timeless pieces, from restored Victorian pocket watches to iconic mid-century chronographs. Each watch in our collection is carefully inspected, serviced, and curated by our team of expert horologists to ensure it meets the highest standards of quality and authenticity.</p>
+
+            <p>We invite you to explore our collection and find a timepiece that doesn't just tell the time, but also tells a story.</p>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>About Us</h4><p>Founded in 1928, The Heritage Timekeeper is dedicated to preserving the art of watchmaking.</p></div>
+                <div class="footer-section"><h4>Shop</h4><a href="products.html">All Products</a><a href="#">Accessories</a></div>
+                <div class="footer-section"><h4>Support</h4><a href="contact.html">Contact Us</a><a href="#">Shipping & Returns</a></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 The Heritage Timekeeper. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

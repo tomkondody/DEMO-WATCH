@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection - The Heritage Timekeeper</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+        <header class="main-header">
+            <div class="container">
+                <a href="index.html" class="logo">The Heritage Timekeeper</a>
+                <nav class="main-nav" id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About</a>
+                    <a href="cart.html">Cart</a> <!-- Changed from Contact -->
+                </nav>
+                <!-- This container for clock and cart helps with layout -->
+                <div style="display: flex; align-items: center;">
+                    <div class="header-clock" id="clock"></div>
+                    <div class="header-cart">
+                        <a href="cart.html" aria-label="View Shopping Cart">
+                            <!-- You can use an emoji or an SVG icon here -->
+                            🛒
+                        </a>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </header>
+    <main>
+        <section class="page-header">
+            <h1>Our Curated Collection</h1>
+        </section>
+        <div class="container">
+            <div class="products-grid" id="all-products-grid">
+                </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>About Us</h4><p>Founded in 1928, The Heritage Timekeeper is dedicated to preserving the art of watchmaking.</p></div>
+                <div class="footer-section"><h4>Shop</h4><a href="products.html">All Products</a><a href="#">Accessories</a></div>
+                <div class="footer-section"><h4>Support</h4><a href="contact.html">Contact Us</a><a href="#">Shipping & Returns</a></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 The Heritage Timekeeper. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <img src="" alt="Product Image" class="modal-image" id="modal-image">
+            <div class="modal-info">
+                <h3 id="modal-title"></h3>
+                <div class="price" id="modal-price"></div>
+                <p id="modal-description"></p>
+                <a href="#" id="modal-details-link" class="btn btn-primary">View Full Details</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
